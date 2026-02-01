@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do Web Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form class="add-task-form hidden">
+        Add Task
+        <input type="text" placeholder="Task Name:" class="task-name-form">
+        <textarea placeholder="Task Description:" class="task-description-form"></textarea>
+        <div class="options">
+            <input type="date" min="2026-02-01" class="calendar">
+            <select class="status-dropdown">
+                <option class="status not-started">
+                    Not Started  
+                </option>
+                <option class="status in-progress">
+                    In Progress    
+                </option>
+                <option class="status done">
+                    Done   
+                </option>
+            </select>
+        </div>
+        <div class="buttons">
+            <div class="button submit-button">Submit</div>
+            <div class="button close-button">Close</div>
+        </div>
+    </form>
+    <div class="to-do-list-container">
+        <div class="button add-task-button">Add Task</div>
+        <div class="to-do-list"></div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
